@@ -1,0 +1,1141 @@
+/* Importera typsnitt 'IM Fell English SC'  */
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap');
+
+/* ====================== Generell Config ====================== */
+html {
+    overflow-x: hidden; /* Förhindra horisontell scroll */
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    height: 100svh; /* Begränsar viewport så att inget viktigt döljs bakom UI */
+    font-family: 'IM Fell English SC', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* ====================== Ljust läge Config ====================== */
+.light-mode {
+    background-color: #deb887;
+    color: #4c2b17;
+}
+
+.light-mode a,
+svg {
+    color: #4c2b17;
+    fill: #4c2b17;
+    font-weight: bold;
+}
+
+.light-mode .bar {
+    background-color: #4c2b17;
+}
+
+.light-mode .removeFavoritesBtn {
+    background-color: #deb887;
+}
+
+/* ====================== Mörkt läge Config ====================== */
+.dark-mode {
+    background-color: #4c2b17;
+    color: #deb887;
+}
+
+.dark-mode a {
+    color: #deb887;
+}
+
+.dark-mode svg {
+    fill: #deb887;
+}
+
+.dark-mode .bar {
+    background: #deb887;
+}
+
+.dark-mode .removeFavoritesBtn {
+    background-color: #4c2b17;
+}
+
+.dark-mode .removeFavoritesBtn img {
+    filter: invert(1);
+}
+
+/* ====================== Hero Config ====================== */
+#homePage {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url(assets/images/pexels-minan1398-694740.jpg); /* Lätt mörkläggning över bilden */
+    background-position: center;
+    background-size: cover;
+    height: 75vh;
+    min-height: 35rem;
+}
+
+.heroHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10rem auto;
+}
+
+.heroHeader h2 {
+    font-size: 8rem;
+    color: #f0ece1; /* Snällare färg än helvitt */
+}
+
+#favoritesPage {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0)),
+        url(assets/images/pexels-polina-zimmerman-3747468.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 75vh;
+    min-height: 35rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6); /* Mjukare kant */
+}
+
+#favoritesHeroHeader {
+    color: #f0ece1; /* Snällare färg än helvitt */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 8rem;
+}
+
+#favoritesHeroHeader h2 {
+    font-size: 10rem;
+}
+
+#favoritesHeroHeader p {
+    font-size: 3rem;
+}
+
+.light-mode #favoritesHeroHeader h2,
+.heroHeader h2 {
+    text-shadow: 5px 5px #deb887;
+}
+
+.light-mode #favoritesHeroHeader p {
+    text-shadow: 2px 2px #deb887;
+}
+
+.dark-mode #favoritesHeroHeader h2 {
+    text-shadow: 5px 5px #4c2b17;
+}
+
+.dark-mode #favoritesHeroHeader p {
+    text-shadow: 2px 2px #4c2b17;
+}
+
+.dark-mode .heroHeader h2 {
+    text-shadow: 5px 5px #4c2b17;
+}
+
+/* ====================== Searchbar Config ====================== */
+.searchBar {
+    height: 5rem;
+    width: 60svw;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.5);
+}
+
+#book-search {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-size: 3rem;
+    border-top-left-radius: 1.6rem;
+    border-bottom-left-radius: 1.6rem;
+    background-color: #f0ece1; /* Snällare färg än helvitt */
+}
+
+#search-btn {
+    padding: 0.7rem 1rem;
+    border: none;
+    border-top-right-radius: 1.6rem;
+    border-bottom-right-radius: 1.6rem;
+    cursor: pointer;
+    font-size: 2.5rem;
+}
+
+.light-mode .searchBar {
+    border: 8px double #deb887;
+    border-radius: 2rem;
+}
+
+.light-mode #search-btn {
+    background: #deb887;
+    color: #4c2b17;
+}
+
+.dark-mode .searchBar {
+    border: 8px double #deb887;
+    border-radius: 2rem;
+}
+
+.dark-mode #search-btn {
+    background: #4c2b17;
+    color: #deb887;
+}
+
+/* ====================== Nav-bar Config ====================== */
+.hero nav {
+    display: flex;
+    padding: 0 1rem 0 1rem; /* Ger utrymme längst ut på kanterna */
+    height: 7rem;
+    position: sticky;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6); /* Mjukare kant */
+    backdrop-filter: blur(25px);
+    z-index: 999; /* Se till att navbar alltid positioneras längst fram */
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo-icon {
+    width: 7rem;
+    height: 5rem;
+}
+
+.nav-logo {
+    display: flex;
+    font-size: 4rem;
+}
+
+.nav-menu li {
+    display: flex;
+    text-align: center;
+    gap: 3rem;
+}
+
+.nav-menu a {
+    font-size: 1.8rem;
+    transition: 0.4s ease;
+}
+
+.nav-menu a:hover {
+    color: lightgrey;
+    transform: scale(1.3);
+}
+
+/* Hamburgar-meny config */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hamburgar-meny "bar" config */
+.bar {
+    display: block;
+    width: 35px;
+    height: 4px;
+    margin: 6px auto;
+    border-radius: 1em;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Ljust/mörkt-läge knapp config */
+#theme-button {
+    background: none;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s ease;
+}
+
+#theme-button svg {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+#theme-button:hover {
+    transform: scale(1.3);
+}
+
+/* Visuell feedback när användaren klickar på knappen */
+#theme-button:active {
+    transform: scale(0.8);
+    transition: 0.1s ease;
+}
+
+.lightMode-icon {
+    display: inline;
+}
+
+.darkMode-icon {
+    display: none;
+}
+
+.dark-mode .lightMode-icon {
+    display: none; /* Göm ljust läge ikon när mörkt läge är aktivt */
+}
+
+.dark-mode .darkMode-icon {
+    display: inline;
+}
+
+.light-mode .hero nav {
+    background: rgba(222, 184, 135, 0.7);
+    text-shadow: 1px 1px #deb887;
+}
+
+.dark-mode .hero nav {
+    background: rgba(76, 43, 23, 0.3);
+}
+
+/* ====================== Bok-karusell Config ====================== */
+#s2 {
+    height: 35rem;
+    display: flex;
+}
+
+/* Bok-karusell */
+.carousel {
+    display: flex;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    -ms-overflow-style: none; /* Gömmer scrollbar för Edge */
+    scrollbar-width: none; /* Gömmer scrollbar för Firefox */
+}
+
+.carousel-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    animation: spin 30s infinite linear;
+    padding-right: 3rem; /* Utrymme mellan karusell-grupperna */
+}
+
+.carousel::-webkit-scrollbar {
+    display: none; /* Gömmer scrollbar för Chrome, Safari och Opera */
+}
+
+.carousel-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    overflow: hidden;
+    padding: 1rem;
+    height: 28rem;
+    width: 18rem;
+    border-radius: 3rem;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.carousel-cell img {
+    width: 80%;
+    height: 70%;
+    object-fit: cover;
+    border: 0.8rem double;
+    border-radius: 1rem;
+}
+
+.carousel-cell h4 {
+    font-size: 1.3rem;
+    border: 0.4rem double;
+    border-radius: 1rem;
+    backdrop-filter: blur(20px);
+}
+
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+    to {
+        translate: -100%;
+    }
+}
+
+/* Bok-karusell ljust/mörkt tema config*/
+.light-mode #s2 {
+    background: url(assets/images/pexels-fwstudio-33348-172303.jpg);
+    background-size: cover;
+}
+
+.light-mode .carousel-cell {
+    background: url(assets/images/pexels-alfomedeiros-19446110.jpg);
+    background-size: cover;
+}
+
+.light-mode .carousel-cell img,
+.carousel-cell h4 {
+    border-color: #deb887;
+}
+
+.light-mode .carousel-cell h4 {
+    text-shadow: 2px 2px black;
+    color: #f0ece1;
+    padding: 0.5rem;
+}
+
+.dark-mode #s2 {
+    background: url(assets/images/pexels-efrem-efre-2786187-34464883.jpg);
+    background-size: cover;
+}
+
+.dark-mode .carousel-cell {
+    background: url(assets/images/pexels-186116490-11751919.jpg);
+    background-size: cover;
+}
+
+.dark-mode .carousel-cell img {
+    border-color: #4c2b17;
+}
+
+.dark-mode .carousel-cell h4 {
+    border-color: #4c2b17;
+}
+
+.dark-mode .carousel-cell h4 {
+    color: #4c2b17;
+    text-shadow: 1px 1px #f0ece1;
+    padding: 0.5rem;
+}
+
+/* ====================== Sökresultat Config ====================== */
+.search-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+#search-results {
+    padding: 2rem;
+    background-color: #deb887;
+    color: #4c2b17;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    border-top: 3px solid #deb887;
+    border-bottom: 3px solid #deb887;
+    transition: all 0.3s ease-in-out;
+}
+
+#search-results div {
+    background-color: #4c2b17;
+    color: #deb887;
+    border-radius: 0.3rem;
+    padding: 0.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+#search-results div img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 0.5rem;
+}
+
+#search-results div h4 {
+    font-size: 1rem;
+    margin: 0.3rem 0 0 0;
+}
+
+/* Favoritknapp på korten */
+.search-card {
+    position: relative;
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #deb887;
+    font-size: 1.2rem;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.2);
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* ====================== Populära Kategorier Config ====================== */
+#popularCategories {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 50rem;
+}
+
+#popularCategories h2 {
+    font-size: 6rem;
+    color: #f0ece1;
+    text-shadow: 4px 4px #4c2b17;
+}
+
+#popularCategories p {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.section-header {
+    padding: 1.2rem;
+    border: 1.2rem double;
+    border-radius: 6rem;
+    backdrop-filter: blur(4px);
+    margin-top: 2rem;
+}
+
+.light-mode .section-header {
+    border-color: #4c2b17;
+}
+
+.dark-mode .section-header {
+    border-color: #deb887;
+}
+
+.categoryCarousel {
+    color: white;
+    font-size: 1.5rem;
+    width: 100%;
+    overflow-x: auto;
+
+    -ms-overflow-style: none; /* Gömmer scrollbar för Edge */
+    scrollbar-width: none; /* Gömmer scrollbar för Firefox */
+
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: 2rem;
+    scroll-behavior: smooth;
+    anchor-name: --categoryCarousel;
+    scroll-snap-type: x mandatory; /* Innehållet placeras snyggare vid scrollning */
+}
+
+.categoryCarousel::-webkit-scrollbar {
+    display: none; /* Gömmer scrollbar för Chrome, Safari och Opera */
+}
+
+.categoryCarousel::scroll-button(right),
+.categoryCarousel::scroll-button(left) {
+    content: '🢡';
+    border: none;
+    font-size: 3rem;
+    border-radius: 50%;
+    position: fixed;
+    position-anchor: --categoryCarousel;
+    position-area: bottom center;
+    translate: 80%;
+}
+
+.light-mode .categoryCarousel::scroll-button(right),
+.categoryCarousel::scroll-button(left) {
+    background-color: #4c2b17;
+    color: #f0ece1;
+}
+
+.dark-mode .categoryCarousel::scroll-button(right) {
+    background-color: #deb887;
+    color: #4c2b17;
+}
+
+.dark-mode .categoryCarousel::scroll-button(left) {
+    background-color: #deb887;
+    color: #4c2b17;
+}
+
+.categoryCarousel::scroll-button(left) {
+    content: '🢠';
+    position-area: bottom center;
+    translate: -80%;
+}
+
+/* Sänker synligheten på scrollbar-knappen om det inte går att scrolla mer */
+.categoryCarousel::scroll-button(right):disabled,
+.categoryCarousel::scroll-button(left):disabled {
+    opacity: 0.6;
+}
+
+.categoryCarousel::scroll-button(right):hover,
+.categoryCarousel::scroll-button(left):hover {
+    opacity: 0.8;
+}
+
+.carousel-box {
+    flex: 0 0 15rem;
+    height: 25rem;
+    border-radius: 2rem;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    text-align: center;
+    border: 0.5rem outset;
+    cursor: pointer;
+    transition: 0.4s ease;
+    scroll-snap-align: start; /* Innehållet placeras snyggare vid scrollning */
+}
+
+.carousel-box:hover {
+    transform: scale(1.05);
+}
+
+/* Bildstil exakt som i övre karusellen */
+.carousel-box img {
+    width: 80%;
+    height: 70%;
+    object-fit: cover;
+    border: 0.7rem double;
+    border-radius: 1rem;
+}
+
+/* Textstil — kategori istället för boktitel */
+.carousel-box p {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+}
+
+.light-mode #popularCategories {
+    background: url(assets/images/pexels-edward-jenner-4252521.jpg);
+    background-size: cover;
+}
+
+.light-mode .carousel-box {
+    border-color: #4c2b17;
+    background: #4c2b17;
+}
+
+.light-mode .carousel-box img {
+    border-color: #deb887;
+}
+
+.light-mode .carousel-box p {
+    color: #f0ece1;
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode #popularCategories {
+    background: url(assets/images/pexels-pixabay-301378.jpg);
+    background-size: cover;
+}
+
+.dark-mode .carousel-box {
+    background: #deb887;
+    border-color: #deb887;
+}
+
+.dark-mode .carousel-box img {
+    border-color: #4c2b17;
+}
+
+.dark-mode .carousel-box p {
+    color: #4c2b17;
+    text-shadow: 2px 2px #f0ece1;
+}
+
+/* ====================== Favorit-listan Config ====================== */
+#favoritesList {
+    height: auto;
+    padding: 5rem 3rem 3rem 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.favoritesBookCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 1rem;
+    height: 28rem;
+    width: 14rem;
+    border-radius: 2rem;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.4);
+}
+
+.book-cover {
+    width: 100%;
+    height: 55%;
+    border-radius: 2rem;
+    object-fit: cover;
+    border: 6px double;
+}
+
+.book-info {
+    border-radius: 0.8rem;
+    border: 4px double;
+    padding: 0.4rem 0.8rem;
+    text-align: center;
+}
+
+.book-info h2 {
+    color: white;
+    font-size: 1.1rem;
+}
+
+.book-info h3 {
+    color: white;
+    font-size: 1.1rem;
+}
+
+.removeFavoritesBtn {
+    border: none;
+    border-radius: 50%;
+    padding: 6px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.removeFavoritesBtn:hover {
+    transform: scale(1.1);
+}
+
+.removeFavoritesBtn:active {
+    transform: scale(0.85);
+    transition: 0.1s ease;
+}
+
+.removeFavoritesBtn img {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.light-mode #favoritesList {
+    background: #deb887;
+}
+
+.light-mode .favoritesBookCard {
+    background: #4c2b17;
+}
+
+.light-mode .favoritesBookCard .book-info,
+.favoritesBookCard .book-cover {
+    border-color: #deb887;
+}
+
+.light-mode .favoritesBookCard .book-info h2,
+.favoritesBookCard .book-info h3 {
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode #favoritesList {
+    background: url(assets/images/pexels-digitalbuggu-207908.jpg);
+    background-size: cover;
+}
+
+.dark-mode .favoritesBookCard {
+    background-color: #deb887;
+}
+
+.dark-mode .book-cover,
+.book-info {
+    border-color: #4c2b17;
+    color: #4c2b17;
+}
+
+.dark-mode .favoritesBookCard .book-info h2,
+.favoritesBookCard .book-info h3 {
+    text-shadow: 2px 2px #4c2b17;
+}
+
+/* ====================== Skapa egen bok Config ====================== */
+#createPage {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0)),
+        url(assets/images/pexels-suzyhazelwood-1122865.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 75vh;
+    min-height: 35rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6); /* Mjukare kant */
+}
+
+#createHeroHeader {
+    color: #f0ece1; /* Snällare färg än helvitt */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 8rem;
+}
+
+#createHeroHeader h2 {
+    font-size: 10rem;
+}
+
+#createHeroHeader p {
+    font-size: 3rem;
+}
+
+.light-mode #createHeroHeader h2,
+.heroHeader h2 {
+    text-shadow: 5px 5px black;
+}
+
+.light-mode #createHeroHeader p {
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode #createHeroHeader h2 {
+    text-shadow: 5px 5px #4c2b17;
+}
+
+.dark-mode #createHeroHeader p {
+    text-shadow: 2px 2px #4c2b17;
+}
+
+.dark-mode #createHeroHeader h2 {
+    text-shadow: 5px 5px #4c2b17;
+}
+
+.createBook {
+    display: flex;
+    justify-content: center;
+    padding: 3rem;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.4);
+}
+
+.createBookBox {
+    border: 0.7rem double;
+    padding: 1rem;
+    border-radius: 2rem;
+    backdrop-filter: blur(15px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.createBookTitle input,
+.createBookAuthor input {
+    margin: 0 1rem 1rem 1rem;
+    height: 3rem;
+    font-size: 2rem;
+    border-radius: 1rem;
+    padding-left: 0.7rem;
+}
+
+.createBookTitle h3,
+.createBookAuthor h3 {
+    font-size: 2rem;
+    margin-left: 1rem;
+}
+
+.addBook button {
+    font-family: 'IM Fell English SC', sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    transition: 0.6s ease;
+    cursor: pointer;
+}
+
+.addBook button:hover {
+    transform: scale(1.1);
+}
+
+.light-mode .addBook button {
+    background-color: #4c2b17;
+    color: #f0ece1;
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode .addBook button {
+    background-color: #deb887;
+    color: #4c2b17;
+    text-shadow: 2px 2px #f0ece1;
+}
+
+.myBooks {
+    height: auto;
+    padding: 5rem 3rem 3rem 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.myBookCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 1rem;
+    height: 28rem;
+    width: 14rem;
+    border-radius: 2rem;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.4);
+}
+
+.light-mode .createBook {
+    background: url(assets/images/pexels-fwstudio-33348-172303.jpg);
+    background-size: cover;
+}
+
+.light-mode .myBookCard {
+    background: #4c2b17;
+}
+
+.light-mode .myBookCard .book-info,
+.myBookCard .book-cover {
+    border-color: #deb887;
+}
+
+.light-mode .myBookCard .book-info h2,
+.myBookCard .book-info h3 {
+    text-shadow: 2px 2px black;
+}
+
+.light-mode .createBookBox {
+    border-color: #4c2b17;
+}
+
+.light-mode .createBookTitle h3,
+.createBookAuthor h3 {
+    text-shadow: 2px 2px #f0ece1;
+}
+
+.dark-mode .createBook {
+    background: url(assets/images/pexels-pixabay-301378.jpg);
+    background-size: cover;
+}
+
+.dark-mode .myBookCard {
+    background: #deb887;
+}
+
+.dark-mode .myBookCard .book-info {
+    border-color: #4c2b17;
+}
+
+.dark-mode .myBookCard .book-cover {
+    border-color: #4c2b17;
+}
+
+.dark-mode .myBookCard .book-info h2 {
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode .myBookCard .book-info h3 {
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode .createBookTitle h3 {
+    text-shadow: 2px 2px black;
+}
+
+.dark-mode .createBookAuthor h3 {
+    text-shadow: 2px 2px black;
+}
+
+/* ====================== Footer Config ====================== */
+footer {
+    padding: 1rem;
+    background-color: #4c2b17;
+}
+
+.footerInfo {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 1rem;
+}
+
+.footerInfo a {
+    text-align: center;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.footerInfo a:hover {
+    text-decoration-line: underline;
+}
+
+.footerLogo {
+    display: flex;
+    justify-content: center;
+    margin: 1rem;
+}
+
+.footerLogo a {
+    color: white;
+    font-size: 2rem;
+}
+
+.footerLogo img {
+    height: 2.2rem;
+    width: 3rem;
+}
+
+.footerLogo a:hover {
+    text-decoration-line: underline;
+    text-decoration-color: white;
+}
+
+.app-shops {
+    font-size: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin: 1rem;
+}
+
+.app-shops-icons a {
+    transition: 0.4s ease;
+    color: #deb887;
+}
+
+.app-shops-icons a:hover {
+    transform: scale(1.3);
+    color: lightgrey;
+}
+
+/* ====================== Viewport för mindre skärmar Config ====================== */
+@media (max-width: 1200px) {
+    .nav-logo {
+        font-size: 2.8rem;
+    }
+
+    .logo-icon {
+        height: 3rem;
+        width: 4rem;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        height: 100vh; /* Menyn tar upp hela höjden */
+        top: 0;
+        right: 0;
+        padding: 5rem 1.5rem;
+        box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(16px);
+    }
+
+    .light-mode .hero nav {
+        background: rgba(222, 184, 135, 0.7);
+        backdrop-filter: none;
+    }
+
+    .light-mode .nav-menu {
+        background: rgba(222, 184, 135, 0.3);
+    }
+
+    .dark-mode .hero nav {
+        background: rgba(34, 20, 10, 0.7);
+        backdrop-filter: none;
+    }
+
+    .nav-menu li {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 999;
+    }
+
+    .nav-container .nav-menu.active {
+        display: flex;
+    }
+
+    .menu-toggle.active .bar:nth-child(1) {
+        transform: translateY(11px) rotate(45deg);
+    }
+
+    .menu-toggle.active .bar:nth-child(2) {
+        opacity: 0; /* Gömmer den andra "bar" span elementet */
+    }
+
+    .menu-toggle.active .bar:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    #favoritesHeroHeader {
+        text-align: center;
+    }
+
+    #favoritesHeroHeader h2 {
+        font-size: 6rem;
+    }
+
+    #favoritesHeroHeader p {
+        font-size: 2.4rem;
+    }
+
+    .heroHeader {
+        text-align: center;
+    }
+
+    .heroHeader h2 {
+        font-size: 6rem;
+    }
+
+    .section-header {
+        text-align: center;
+    }
+
+    #popularCategories h2 {
+        font-size: 3.5rem;
+    }
+
+    #createHeroHeader {
+        text-align: center;
+    }
+
+    #createHeroHeader h2 {
+        font-size: 6rem;
+    }
+
+    #createHeroHeader p {
+        font-size: 2.4rem;
+    }
+
+    .createBookTitle input,
+    .createBookAuthor input {
+        height: 2.5rem;
+        font-size: 1.5rem;
+    }
+
+    .createBookTitle h3,
+    .createBookAuthor h3 {
+        font-size: 1.6rem;
+    }
+
+    .addBook button {
+        font-size: 1.4rem;
+    }
+
+    .footerInfo a {
+        font-size: 1.1rem;
+    }
+
+    .app-shops-icons a {
+        font-size: 1.5rem;
+    }
+}
